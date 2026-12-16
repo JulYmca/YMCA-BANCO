@@ -704,7 +704,8 @@
 
     async function addBulkStudents() {
       const raw = document.getElementById("bulk-students-text").value;
-      const lines = raw.split(/?
+      const lines = raw.split(/
+?
 /).map(l => l.trim()).filter(Boolean);
       if (!lines.length) {
         showToast("Pega al menos un nombre");
